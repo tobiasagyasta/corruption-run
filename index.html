@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Corruption Run</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <h1>Corruption Run</h1>
+      </header>
+
+      <section id="start-screen" class="card">
+        <p class="tagline">
+          Collect the cash, dodge the police, and keep your approval rating
+          high!
+        </p>
+        <button id="start-btn" class="btn primary">Start Game</button>
+      </section>
+
+      <section id="game-ui" class="game-ui hidden">
+        <div class="scoreboard card">
+        <div class="score-item">
+          <span class="label">Score</span>
+          <span id="score-value" class="value">0</span>
+        </div>
+        <div class="score-item">
+          <span class="label">High</span>
+          <span id="highscore-value" class="value">0</span>
+        </div>
+        <div class="score-item">
+          <span class="label">Time</span>
+          <span id="timer-value" class="value">0.0</span>
+        </div>
+        <button id="reset-btn" class="btn subtle">Reset Game</button>
+      </div>
+
+        <div class="canvas-wrap card">
+          <canvas id="game-canvas" width="1000" height="600"></canvas>
+          <div id="overlay" class="overlay hidden">
+            <div class="overlay-content">
+              <p class="overlay-title">Caught! Try Again.</p>
+              <p id="final-score" class="overlay-score"></p>
+              <button id="retry-btn" class="btn primary">Play Again</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
